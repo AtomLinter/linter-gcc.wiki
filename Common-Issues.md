@@ -1,4 +1,4 @@
-###Common Problems
+###Checklist
 
 * Ensure that you have GCC installed. You can do this by entering the following command into a terminal/command prompt:
 
