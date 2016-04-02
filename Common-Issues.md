@@ -18,3 +18,5 @@ apm install linter
 1. enable the Debugging Messages option in the package configuration page
 2. Open the Developer Console in Atom (with ```Cmd+Shift+I``` or ```Ctrl+Shift+I```)
 3. Open an issue, reporting your linter-gcc version, the linter-gcc messages that appear in the developer console, and the nature of the problem.
+
+* To avoid generating ```.o``` files everywhere, just add ```-o /dev/null``` to your command-line options on Linux and ```-o NUL``` on Windows.
