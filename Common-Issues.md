@@ -6,7 +6,7 @@
 gcc --version
 ```
 
-* Ensure that you have the base linter installed. linter-gcc went through a re-write for version 6.0.0 to enable linting on-the-fly, and the automatic installation of package dependencies was temporarily removed. It was re-introduced again in version 0.6.6. To install the base linter, enter the following command into a temrinal/command prompt:
+* Ensure that you have the base linter installed. linter-gcc went through a re-write for version 0.6.0 to enable linting on-the-fly, and the automatic installation of package dependencies was temporarily removed. It was re-introduced again in version 0.6.6. To install the base linter, enter the following command into a temrinal/command prompt:
 
 ```
 apm install linter
