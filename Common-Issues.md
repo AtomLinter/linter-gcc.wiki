@@ -1,3 +1,6 @@
+###Note for Mac OSX Users:
+If you intend to use linter-gcc on OSX, you need to install GCC using Homebrew. The `gcc`/`g++` commands that are available after installing XCode actually point to clang. Please see [this issue](https://github.com/hebaishi/linter-gcc/issues/62) for more information.
+
 ###Checklist
 
 * Ensure that you have GCC installed. You can do this by entering the following command into a terminal/command prompt:
