@@ -8,6 +8,8 @@ Then you need to add this to your system PATH. As an example, if your PATH is `C
 
 Finally, set the linter-gcc executable path to `g++.exe` or `gcc.exe`. Note that you **MUST NOT** set it to `C:\MinGW\bin\g++.exe` or `C:\MinGW\bin\gcc.exe`. You must **NOT** specify the full path, only the name of the executable.
 
+Try closing any GitHub application (Atom, GitHub Shell, GitHub Desktop) and reopening again if the problem persists.
+
 ## Setting System `PATH`
 
 ### Windows 10 and Windows 8
