@@ -39,4 +39,4 @@ Try closing any GitHub application (Atom, GitHub Shell, GitHub Desktop) and reop
 
 1. Select Start, select Control Panel. double click System, and select the Advanced tab.
 2. Click Environment Variables. In the section System Variables, find the PATH environment variable and select it. Click Edit. If the PATH environment variable does not exist, click New.
-3. In the Edit System Variable (or New System Variable) window, specify the value of the PATH environment variable. Click OK. Close all
+3. In the Edit System Variable (or New System Variable) window, specify the value of the PATH environment variable. Click OK. Close all remaining windows by clicking OK.
